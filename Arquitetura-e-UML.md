@@ -24,7 +24,7 @@ O projeto Study Forge apresenta uma complexidade não trivial que justifica o us
 
 O diagrama abaixo representa a estrutura consolidada do sistema, incluindo as hierarquias de usuários, demandas, mixins de auditoria e os padrões de projeto aplicados.
 
-<img width="600" height="700" alt="Diagrama UML StudyForge" src="https://github.com/user-attachments/assets/2d2be1d4-7b53-4663-8834-024d3ae0d598" />
+<img width="800" height="700" alt="Diagrama UML StudyForge" src="https://github.com/user-attachments/assets/2d2be1d4-7b53-4663-8834-024d3ae0d598" />
 
 
 
