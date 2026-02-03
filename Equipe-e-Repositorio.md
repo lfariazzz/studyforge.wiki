@@ -11,7 +11,7 @@ A equipe é composta por estudantes de Engenharia de Software, cada um contribui
 | Nome Completo | Usuário GitHub | Papel no Projeto |
 | :--- | :--- | :--- |
 | **Levi Farias** | [@lfariazzz](https://github.com/lfariazzz) | Funções à definir |
-| **Henrique Coimbra** | [@HenriqueCoimbra12](https://github.com/HenriqueCoimbra12) | Desenvolvedor Backend |
+| **Henrique Coimbra** | [@HenriqueCoimbra12](https://github.com/HenriqueCoimbra12) | Funções à definir |
 | **André Wesley** | [@andre-wesleyy](https://github.com/andre-wesleyy) | Funções à definir |
 | **Malaquias de Oliveira** | [@malaquiaso841-cyber](https://github.com/malaquiaso841-cyber) | Funções à definir |
 
