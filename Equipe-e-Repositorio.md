@@ -8,12 +8,12 @@ Nesta página, apresentamos os desenvolvedores responsáveis pelo projeto **Stud
 
 A equipe é composta por estudantes de Engenharia de Software, cada um contribuindo para a arquitetura, lógica de negócios e persistência do sistema.
 
-| Nome Completo | Usuário GitHub | Papel no Projeto |
-| :--- | :--- | :--- |
-| **Levi Farias** | [@lfariazzz](https://github.com/lfariazzz) | Funções à definir |
-| **Henrique Coimbra** | [@HenriqueCoimbra12](https://github.com/HenriqueCoimbra12) | Funções à definir |
-| **André Wesley** | [@andre-wesleyy](https://github.com/andre-wesleyy) | Funções à definir |
-| **Malaquias de Oliveira** | [@malaquiaso841-cyber](https://github.com/malaquiaso841-cyber) | Funções à definir |
+| Integrante | Papel no Projeto | Responsabilidades no Desenvolvimento | Usuário GitHub |
+| :--- | :--- | :--- | :--- |
+| **Levi Farias** | Líder Técnico / Documentador / Desenvolver Backend | "RepositorioGeral, Configuracoes, Notificador, Integração FastAPI","JSON, Dicionários, Persistência e Design Patterns | [@lfariazzz](https://github.com/lfariazzz) |
+| **Henrique Coimbra** | Funções à definir | Hierarquia de Usuario (Secretario, Gestor, Professor, Aluno)","Herança, Métodos Abstratos e Polimorfismo." | [@HenriqueCoimbra12](https://github.com/HenriqueCoimbra12) |
+| **André Wesley** | Funções à definir | "Hierarquia de Demanda (Infraestrutura, Pedagogica) e DemandaFactory","Encapsulamento de regras de negócio (RN02, RN03, RN04) e "AuditMixin" - Relacionamentos de Composição/Agregação e Herança Múltipla. | [@andre-wesleyy](https://github.com/andre-wesleyy) |
+| **Malaquias de Oliveira** | Funções à definir | "Estrutura de Domínio (Municipio, Escola, Turma) " | [@malaquiaso841-cyber](https://github.com/malaquiaso841-cyber) |
 
 ---
 
