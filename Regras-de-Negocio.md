@@ -4,9 +4,9 @@
 | :--- | :--- | :--- |
 | **RN01** | Controle de Acesso | Hierarquia e Contexto |
 | **RN02** | Alerta de Evasão | Automação e Frequência |
-| **RN03** | Fluxo de Licitação | Estados e Autorização |
-| **RN04** | Validação Pedagógica | Lógica de Persistência |
-| **RN05** | Auditoria Crítica | Rastreabilidade (Mixin) |
+| **RN03** | Validação Pedagógica | Estados e Autorização |
+| **RN04** | Fluxo de Licitação | Rastreabilidade (Mixin) |
+| **RN05** | Auditoria Crítica | Lógica de Persistência |
 | **RN06** | Notificação de Urgência | Padrão Observer |
 | **RN07** | Integridade Territorial | Validação (Setters) |
 | **RN08** | Choque de Horários | Concorrência de Tempo |
