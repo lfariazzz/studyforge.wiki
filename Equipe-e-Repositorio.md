@@ -10,7 +10,7 @@ A equipe é composta por estudantes de Engenharia de Software, cada um contribui
 
 | Integrante | Papel no Projeto | Responsabilidades no Desenvolvimento | Usuário GitHub |
 | :--- | :--- | :--- | :--- |
-| **Levi Farias** | Líder Técnico / Documentador / Desenvolver Backend | `RepositorioGeral`(Dados), `Configuracoes`, `Notificador`, Integração FastAPI - (JSON, Dicionários, Persistência e Design Patterns).  Encapsulamento de regras de negócio, `DemandaFactory` (RN02, RN03, RN04) | [@lfariazzz](https://github.com/lfariazzz) |
+| **Levi Farias** | Líder Técnico / Documentador / Desenvolver Backend | `RepositorioGeral`(Dados), `Configuracoes`(RN02, RN03, RN04), `Notificador`, Integração FastAPI - (JSON, Dicionários, Persistência e Design Patterns).  Encapsulamento de regras de negócio, `DemandaFactory` | [@lfariazzz](https://github.com/lfariazzz) |
 | **Henrique Coimbra** | Funções à definir | `AuditMixin` e Hierarquia de `Demanda` - `Infraestrutura` e `Pedagogica`,  - (Relacionamentos de Composição/Agregação e Herança Múltipla). | [@HenriqueCoimbra12](https://github.com/HenriqueCoimbra12) |
 | **André Wesley** | Funções à definir | Hierarquia de `Usuario` - `Secretario`, `Gestor`, `Professor`, `Aluno` - (Herança, Métodos Abstratos e Polimorfismo). | [@andre-wesleyy](https://github.com/andre-wesleyy) |
 | **Malaquias de Oliveira** | Funções à definir | Estrutura de Domínio - `Municipio`, `Escola`, `Turma` | [@malaquiaso841-cyber](https://github.com/malaquiaso841-cyber) |
